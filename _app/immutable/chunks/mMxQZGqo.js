@@ -1,0 +1,1 @@
+import{Q as e}from"./BCHOtJvZ.js";e();

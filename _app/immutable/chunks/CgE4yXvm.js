@@ -1,0 +1,1 @@
+import{l as e}from"./Dtip7ZOm.js";function t(t,n){throw new e(t,n)}export{t};
